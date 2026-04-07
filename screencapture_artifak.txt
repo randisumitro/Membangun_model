@@ -1,0 +1,30 @@
+[SCREENSHOT AKAN DIISI MANUAL]
+
+Screenshot Instructions for MLflow Artifacts - Kriteria 2
+======================================================
+
+Author: Randi Sumitro
+
+What to screenshot:
+1. Confusion matrix plot from advanced model artifacts
+2. Feature importance plot from advanced model artifacts
+3. ROC curve plot from advanced model artifacts
+4. Model metadata JSON file content
+5. Artifact list showing all logged files
+
+How to access:
+1. Open MLflow UI: http://localhost:5000
+2. Go to "Titanic-Advanced-Model" experiment
+3. Click on the latest run
+4. Navigate to Artifacts section
+5. Click on each artifact to view/download
+
+Screenshot requirements:
+- Show confusion matrix with clear labels (Not Survived/Survived)
+- Display feature importance chart with feature names
+- Include ROC curve with AUC score
+- Show artifact file structure
+- Include browser URL bar
+
+Save as: screencapture_artifak.jpg
+Location: Membangun_model/screencapture_artifak.jpg

@@ -1,0 +1,30 @@
+[SCREENSHOT AKAN DIISI MANUAL]
+
+Screenshot Instructions for MLflow Dashboard - Kriteria 2
+=========================================================
+
+Author: Randi Sumitro
+
+What to screenshot:
+1. MLflow UI main dashboard showing experiment list
+2. Titanic-Basic-Model experiment with runs
+3. Titanic-Advanced-Model experiment with runs
+4. Model parameters and metrics comparison
+5. Artifacts section showing confusion matrix and feature importance plots
+
+How to access:
+1. Run: cd Membangun_model && python modelling.py
+2. Run: python modelling_tuning.py  
+3. Open browser: http://localhost:5000
+4. Navigate to Experiments tab
+5. Click on "Titanic-Basic-Model" and "Titanic-Advanced-Model"
+
+Screenshot requirements:
+- Show the complete MLflow interface
+- Include browser URL bar showing localhost:5000
+- Capture experiment names, run IDs, and metrics
+- Show artifact files (confusion_matrix.png, feature_importance.png)
+- Display model parameters and performance metrics
+
+Save as: screencapture_dashboard.jpg
+Location: Membangun_model/screencapture_dashboard.jpg
